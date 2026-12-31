@@ -225,3 +225,6 @@ returned within their target response times. The protocol test recorded
 ## License
 
 Apache License 2.0. See `LICENSE`.
+
+The PDF files in `docs` are third-party documents and are not covered
+by that license. See `docs/NOTICE`.

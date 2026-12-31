@@ -1,0 +1,10 @@
+Third-party documents
+
+The PDF files in this folder are third-party documents. They are not
+covered by the Apache License 2.0 that applies to this driver.
+
+- MT9T001_Datasheet.pdf is the MT9T001 sensor datasheet.
+- QHY5T user manual.pdf is the QHY5T camera manual.
+
+These files remain under the copyright of their original publishers.
+This notice does not grant permission to redistribute them.
