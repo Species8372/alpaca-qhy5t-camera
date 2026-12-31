@@ -142,8 +142,7 @@ The server reads optional command-line values:
 | `--no-discovery` | discovery enabled | Disable UDP discovery |
 
 If `--firmware` is omitted, the server looks for `firmware\qhy5t.hex`
-and then for `qhy5tviewer-master\etc\qhyccd\qhy5t.hex` in the current
-directory and its parents.
+in the current directory and its parents.
 
 The HTTP server listens on `http://0.0.0.0`, so local clients can use
 `http://127.0.0.1`. Discovery uses UDP 32227.

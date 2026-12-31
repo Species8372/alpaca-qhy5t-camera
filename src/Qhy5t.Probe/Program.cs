@@ -113,8 +113,7 @@ internal static class Program
         {
             foreach (var relative in new[]
             {
-                Path.Combine("firmware", "qhy5t.hex"),
-                Path.Combine("qhy5tviewer-master", "etc", "qhyccd", "qhy5t.hex")
+                Path.Combine("firmware", "qhy5t.hex")
             })
             {
                 var candidate = Path.Combine(directory.FullName, relative);

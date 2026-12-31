@@ -29,7 +29,7 @@ function Find-FirmwareFile {
 function Find-FallbackFirmwareFile {
     $directory = Get-Item -LiteralPath $root
     while ($null -ne $directory) {
-        $candidate = Join-Path $directory.FullName 'qhy5tviewer-master\etc\qhyccd\qhy5t.hex'
+        $candidate = Join-Path $directory.FullName 'qhy5t.hex'
         if (Test-Path -LiteralPath $candidate) {
             return [IO.Path]::GetFullPath($candidate)
         }
