@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+artifacts/
+captures/
+firmware/
+driver/
+*.hex
+*.zip
+.vs/
+*.user
+*.suo
